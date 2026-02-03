@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кофейня Арома</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:Arial,sans-serif;line-height:1.6;color:#333}
+        .container{max-width:1200px;margin:0 auto;padding:0 20px}
+        
+        /* Header */
+        .header{background:#DA291C;color:#fff;padding:40px 0;text-align:center}
+        .logo{display:flex;align-items:center;justify-content:center;gap:15px;margin-bottom:10px}
+        .logo i{font-size:2.5rem;color:#FFC72C}
+        .logo h1{font-size:2.5rem;font-weight:900}
+        .tagline{font-size:1.2rem;margin-bottom:20px}
+        .nav{display:flex;justify-content:center;gap:15px;flex-wrap:wrap}
+        .nav-link{color:#fff;text-decoration:none;padding:10px 20px;background:rgba(255,255,255,0.2);border-radius:20px}
+        
+        /* Sections */
+        .section{padding:60px 0}
+        .section-title{text-align:center;font-size:2rem;margin-bottom:40px;color:#DA291C}
+        .section-title::after{content:'';display:block;width:60px;height:4px;background:#FFC72C;margin:15px auto}
+        
+        /* About */
+        .about{background:#fff}
+        .about-content{display:grid;grid-template-columns:2fr 1fr;gap:40px;align-items:center}
+        .about-text p{margin-bottom:15px;font-size:1.1rem}
+        .about-pattern{display:flex;gap:15px;justify-content:center}
+        .pattern-circle{width:60px;height:60px;border-radius:50%;background:#FFC72C}
+        .pattern-circle:nth-child(2){width:40px;height:40px;background:#DA291C}
+        
+        /* Menu */
+        .menu{background:#f5f5f5}
+        .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+        .menu-item{background:#fff;padding:25px;border-radius:15px;display:flex;gap:15px;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+        .menu-icon{width:60px;height:60px;background:#DA291C;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.5rem;flex-shrink:0}
+        .menu-info h3{color:#DA291C;margin-bottom:5px}
+        .price{background:#FFC72C;padding:5px 15px;border-radius:20px;font-weight:bold;display:inline-block;margin-top:10px}
+        
+        /* Interior */
+        .interior{background:#fff}
+        .floor-plan{background:#FDF8F3;padding:20px;border-radius:15px;margin-bottom:30px;border:3px solid #FFC72C}
+        .interior-svg{width:100%;max-width:700px;display:block;margin:0 auto}
+        .zones-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+        .zone-card{background:#f5f5f5;padding:30px;border-radius:15px;text-align:center}
+        .zone-icon{width:70px;height:70px;background:#FFC72C;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 15px;font-size:1.8rem}
+        .zone-card h3{color:#DA291C;margin-bottom:10px}
+        
+        /* Contacts */
+        .contacts{background:#f5f5f5}
+        .contacts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+        .contact-card{background:#fff;padding:30px;border-radius:15px;text-align:center}
+        .contact-card i{font-size:2.5rem;color:#DA291C;margin-bottom:15px}
+        .contact-card h3{margin-bottom:10px}
+        
+        /* Footer */
+        .footer{background:#292929;color:#fff;padding:30px 0;text-align:center}
+        .footer-logo{display:flex;align-items:center;justify-content:center;gap:10px;font-size:1.2rem;margin-bottom:10px}
+        .footer-logo i{color:#FFC72C}
+        
+        /* Mobile */
+        @media(max-width:768px){
+            .about-content{grid-template-columns:1fr}
+            .menu-item{flex-direction:column;text-align:center}
+            .menu-icon{margin:0 auto}
+            .nav{gap:10px}
+            .nav-link{padding:8px 15px;font-size:0.9rem}
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-mug-hot"></i>
+                <h1>Кофейня Арома</h1>
+            </div>
+            <p class="tagline">I'm lovin' it! ☕</p>
+            <nav class="nav">
+                <a href="#about" class="nav-link">О нас</a>
+                <a href="#menu" class="nav-link">Меню</a>
+                <a href="#interior" class="nav-link">Интерьер</a>
+                <a href="#contacts" class="nav-link">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title">О нас</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Кофейня Арома — это ваш любимый фаст-фуд кофе с быстрым обслуживанием и неизменно высоким качеством!</p>
+                    <p>Каждый день тысячи довольных клиентов выбирают нас за скорость, вкус и доступные цены.</p>
+                </div>
+                <div class="about-pattern">
+                    <div class="pattern-circle"></div>
+                    <div class="pattern-circle"></div>
+                    <div class="pattern-circle"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu section">
+        <div class="container">
+            <h2 class="section-title">Наше меню</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-icon"><i class="fas fa-coffee"></i></div>
+                    <div class="menu-info">
+                        <h3>Эспрессо</h3>
+                        <p>Классический крепкий кофе</p>
+                        <span class="price">120 ₽</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-icon"><i class="fas fa-mug-hot"></i></div>
+                    <div class="menu-info">
+                        <h3>Капучино</h3>
+                        <p>Идеальный баланс вкуса</p>
+                        <span class="price">180 ₽</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-icon"><i class="fas fa-glass-water"></i></div>
+                    <div class="menu-info">
+                        <h3>Латте</h3>
+                        <p>Нежный кофе с молоком</p>
+                        <span class="price">190 ₽</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-icon"><i class="fas fa-snowflake"></i></div>
+                    <div class="menu-info">
+                        <h3>Айс-латте</h3>
+                        <p>Освежающий холодный кофе</p>
+                        <span class="price">220 ₽</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-icon"><i class="fas fa-leaf"></i></div>
+                    <div class="menu-info">
+                        <h3>Матча латте</h3>
+                        <p>Японский зелёный чай</p>
+                        <span class="price">250 ₽</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-icon"><i class="fas fa-cookie-bite"></i></div>
+                    <div class="menu-info">
+                        <h3>Круассан</h3>
+                        <p>Свежий слоёный</p>
+                        <span class="price">150 ₽</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="interior" class="interior section">
+        <div class="container">
+            <h2 class="section-title">Наш интерьер</h2>
+            <div class="floor-plan">
+                <svg viewBox="0 0 700 400" class="interior-svg">
+                    <rect x="20" y="20" width="660" height="360" fill="#FDF8F3" stroke="#6B4423" stroke-width="3" rx="10"/>
+                    <rect x="300" y="20" width="100" height="5" fill="#8B6914"/>
+                    <text x="350" y="45" text-anchor="middle" fill="#6B4423" font-size="14" font-weight="bold">ВХОД</text>
+                    <rect x="50" y="60" width="150" height="60" fill="#D4A574" stroke="#6B4423" stroke-width="2" rx="5"/>
+                    <text x="125" y="95" text-anchor="middle" fill="#3D2914" font-size="14" font-weight="bold">БАР</text>
+                    <text x="125" y="110" text-anchor="middle" fill="#6B4423" font-size="20">☕</text>
+                    <rect x="580" y="60" width="80" height="100" fill="#E8F4F8" stroke="#6B4423" stroke-width="2"/>
+                    <text x="620" y="115" text-anchor="middle" fill="#6B4423" font-size="25">🪟</text>
+                    <circle cx="530" cy="110" r="20" fill="#F5E6D3" stroke="#6B4423" stroke-width="2"/>
+                    <text x="530" y="118" text-anchor="middle" fill="#6B4423" font-size="16">🪑</text>
+                    <rect x="250" y="200" width="70" height="70" fill="#D4A574" stroke="#6B4423" stroke-width="2" rx="10"/>
+                    <text x="285" y="240" text-anchor="middle" fill="#3D2914" font-size="25">🪑</text>
+                    <rect x="350" y="200" width="70" height="70" fill="#D4A574" stroke="#6B4423" stroke-width="2" rx="10"/>
+                    <text x="385" y="240" text-anchor="middle" fill="#3D2914" font-size="25">🪑</text>
+                </svg>
+            </div>
+            <div class="zones-grid">
+                <div class="zone-card">
+                    <div class="zone-icon"><i class="fas fa-mug-hot"></i></div>
+                    <h3>Барная стойка</h3>
+                    <p>Идеально для быстрого кофе</p>
+                </div>
+                <div class="zone-card">
+                    <div class="zone-icon"><i class="fas fa-sun"></i></div>
+                    <h3>У окна</h3>
+                    <p>Естественный свет</p>
+                </div>
+                <div class="zone-card">
+                    <div class="zone-icon"><i class="fas fa-couch"></i></div>
+                    <h3>Уютные кресла</h3>
+                    <p>Домашняя атмосфера</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" class="contacts section">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contacts-grid">
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Адрес</h3>
+                    <p>г. Москва, ул. Кофейная, 42</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Телефон</h3>
+                    <p>+7 (495) 123-45-67</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Часы работы</h3>
+                    <p>Пн-Пт: 8:00 - 22:00</p>
+                    <p>Сб-Вс: 9:00 - 23:00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-logo">
+                <i class="fas fa-mug-hot"></i>
+                <span>Кофейня Арома</span>
+            </div>
+            <p>© 2026 Кофейня Арома. I'm lovin' it! ☕</p>
+        </div>
+    </footer>
+
+    <script>
+        // Плавная прокрутка
+        document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+            anchor.addEventListener('click',function(e){
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+            });
+        });
+    </script>
+</body>
+</html>
